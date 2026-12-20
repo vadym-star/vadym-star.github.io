@@ -1,0 +1,148 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vadym Starynets, CV</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:210mm;background:#fff}
+body{font:400 9pt/1.42 'Noto Sans','Segoe UI',Arial,sans-serif;color:#2b3142;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{display:grid;grid-template-columns:66mm 1fr;height:296.5mm;overflow:hidden}
+aside{background:#1d2333;color:#d5dae6;padding:6.5mm 6.5mm 5mm}
+main{padding:8mm 9mm 7mm 8mm}
+.photo{display:block;width:21mm;height:21mm;border-radius:50%;object-fit:cover;margin:0 auto 4mm;border:2px solid #6c8fd6}
+h1{font-size:17pt;line-height:1.15;color:#fff;text-align:center;font-weight:700}
+.role{text-align:center;color:#8fb0f0;font-weight:600;margin:1.2mm 0 4mm}
+aside h2{font-size:8.2pt;letter-spacing:.14em;text-transform:uppercase;color:#fff;border-bottom:1px solid #3a435a;padding-bottom:1mm;margin:2.8mm 0 1.8mm}
+.contact p{margin:0 0 1mm;font-size:8.8pt;word-break:break-word}
+.contact span{display:inline-block;width:6mm;color:#7d8aa6;font-size:8pt}
+.skill-group{margin:0 0 1.4mm}
+.skill-group h3{font-size:8.2pt;color:#fff;font-weight:600;margin-bottom:1.2mm}
+.tags{display:flex;flex-wrap:wrap;gap:1mm}
+.tags span{background:#2c3448;color:#c9d1e3;font-size:7.4pt;padding:.35mm 1.6mm;border-radius:1mm}
+.edu{margin-bottom:2mm}
+.edu b{display:block;color:#fff;font-size:8.6pt}
+.edu i{font-style:normal;display:block;font-size:8.6pt}
+.edu small{color:#7d8aa6;font-size:7.6pt}
+.lang{display:flex;justify-content:space-between;font-size:8.8pt;margin-bottom:1mm}
+.lang b{color:#fff;font-weight:600}
+.lede{font-size:9pt;color:#444b5c;margin-bottom:3.6mm}
+.lede b{color:#1d2333}
+main h2{display:flex;align-items:center;gap:3mm;font-size:9.4pt;letter-spacing:.14em;text-transform:uppercase;color:#2f5fc4;margin:4mm 0 2.2mm}
+main h2::after{content:"";flex:1;border-top:1px solid #d9deea}
+.job{margin-bottom:2.8mm}
+.job-head{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
+.job-head b{font-size:9.8pt;color:#1d2333}
+.job-head b em{font-style:normal;color:#2f5fc4}
+.job-head span{font-size:8.2pt;color:#6b7386;white-space:nowrap}
+.job-sub{font-size:8.2pt;color:#6b7386;margin:.3mm 0 1.4mm}
+ul{padding-left:4.2mm}
+li{margin-bottom:.8mm}
+li::marker{color:#2f5fc4}
+li b{color:#1d2333}
+.proj{display:grid;grid-template-columns:1fr auto;gap:0 4mm;padding:2mm 0;border-bottom:1px dashed #dde2ec}
+.proj:last-child{border-bottom:0}
+.proj b{color:#1d2333;font-size:9.4pt}
+.proj .stack{display:inline-block;background:#e8eefb;color:#2f5fc4;font-size:7.4pt;padding:.2mm 1.6mm;border-radius:1mm;margin-left:1.6mm;vertical-align:1px}
+.proj p{grid-column:1;color:#4c5366;font-size:8.8pt;margin-top:.6mm}
+.proj a{grid-row:1/span 2;grid-column:2;align-self:start;color:#2f5fc4;font-weight:600;font-size:8.2pt;text-decoration:none;white-space:nowrap}
+@media screen{
+  html,body{width:auto;background:#8a94a6}
+  .page{width:210mm;margin:14px auto;box-shadow:0 6px 30px rgba(0,0,0,.25);background:#fff}
+}
+.cv-actions{position:fixed;top:16px;right:16px;display:flex;gap:8px;z-index:50}
+.cv-actions a{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:9px;box-shadow:0 3px 12px rgba(20,30,50,.22)}
+.cv-actions .back{background:#fff;color:#1f2733;border:1px solid #d7dde6}
+.cv-actions .dl{background:#2f5fc4;color:#fff;border:1px solid #2f5fc4}
+@media print{.cv-actions{display:none}}
+</style>
+</head>
+<body>
+<div class="cv-actions">
+  <a class="back" href="./index.html">&larr;&nbsp; Back to portfolio</a>
+  <a class="dl" href="Vadym_Starynets_CV.pdf" download="Vadym_Starynets_CV.pdf">Download PDF</a>
+</div>
+<div class="page">
+<aside>
+  <img class="photo" src="assets/photo.jpg" alt="">
+  <h1>Vadym Starynets</h1>
+  <p class="role">Fullstack Developer</p>
+
+  <h2>Contact</h2>
+  <div class="contact">
+    <p><span>@</span>work.starynets@gmail.com</p>
+    <p><span>T</span>+380 67 803 00 01</p>
+    <p><span>L</span>Burgas, Bulgaria, remote or EU</p>
+    <p><span>W</span><a href="https://vadym-star.github.io" style="color:inherit;text-decoration:none">vadym-star.github.io</a></p>
+    <p><span>in</span>linkedin.com/in/vadymstarynets</p>
+    <p><span>gh</span>github.com/vadym-star</p>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="skill-group"><h3>Languages</h3><div class="tags"><span>JavaScript</span><span>TypeScript</span><span>PHP</span><span>Python</span><span>HTML/CSS</span></div></div>
+  <div class="skill-group"><h3>Frontend and mobile</h3><div class="tags"><span>React</span><span>Next.js</span><span>Responsive UI</span><span>SwiftUI</span><span>Kotlin</span></div></div>
+  <div class="skill-group"><h3>Backend</h3><div class="tags"><span>Node.js</span><span>NestJS</span><span>REST APIs</span><span>PostgreSQL</span><span>Redis</span><span>Socket.IO</span></div></div>
+  <div class="skill-group"><h3>WordPress, speed and SEO</h3><div class="tags"><span>WordPress</span><span>Elementor</span><span>WPML</span><span>WPForms</span><span>Custom shortcodes</span><span>Core Web Vitals</span><span>Technical SEO</span><span>hreflang</span><span>Structured data</span></div></div>
+  <div class="skill-group"><h3>Automation</h3><div class="tags"><span>n8n</span><span>Web scraping</span><span>Telegram Bot API</span><span>LLM APIs</span><span>Scheduled jobs</span><span>Email outreach pipelines</span></div></div>
+  <div class="skill-group"><h3>Infrastructure</h3><div class="tags"><span>Cloudflare Workers</span><span>Docker</span><span>Linux servers</span><span>cPanel/WHM</span><span>DNS</span><span>Git</span><span>GitHub Actions</span></div></div>
+
+  <h2>Education</h2>
+  <div class="edu"><b>Fullstack Developer</b><i>GoIT</i><small>2023 to 2024</small></div>
+  <div class="edu"><b>Bachelor of Philosophy</b><i>Kyiv-Mohyla Academy</i><small>2021 to 2025</small></div>
+
+  <h2>Languages</h2>
+  <div class="lang"><b>Ukrainian</b><span>Native</span></div>
+  <div class="lang"><b>English</b><span>Upper-intermediate (B2)</span></div>
+  <div class="lang"><b>Russian</b><span>Fluent</span></div>
+</aside>
+
+<main>
+  <p class="lede"><b>Fullstack developer who builds, ships and runs production products end to end.</b> Co-founder of Narval, a scheduling product live on iOS, Android and the web. Builder of two data-driven directories on Cloudflare Workers (about 19,500 and 290 pages). WordPress and Elementor work for clients in Japan with 5.0 feedback, and business automation for a training company: scraping, monitoring, Telegram bots and outreach pipelines.</p>
+
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job-head"><b>Freelance Web Developer · <em>Upwork and direct clients</em></b><span>2026 to Present</span></div>
+    <p class="job-sub">Remote · WordPress, Elementor, technical SEO · 5.0 feedback on both Upwork contracts</p>
+    <ul>
+      <li>Redesigned <b>macrolingo.com</b>, a bilingual English and Japanese agency site on WordPress, Elementor and WPML, with reusable templates the client edits without code.</li>
+      <li>Rebuilt <b>Yes! Fudousan</b>, an English-language real estate agency site in Fukuoka, on WordPress, Elementor and WPForms: property pages, validated enquiry forms and custom shortcodes that generate listing cards from the property pages. Moved the finished site from staging to the client's Japanese hosting.</li>
+      <li>Page speed, Core Web Vitals and technical SEO: redirects, canonicals, hreflang, schema, Rank Math and Yoast.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><b>Co-Founder &amp; Developer · <em>Narval</em></b><span>Apr 2026 to Present</span></div>
+    <p class="job-sub">Remote · scheduling and client management product</p>
+    <ul>
+      <li>Co-founded a mobile-first scheduling platform for service businesses (nail, barber, brow and lash, massage and tattoo studios) and designed the product concept and workflows.</li>
+      <li>Two-person team. Native <b>iOS and macOS (SwiftUI)</b> and <b>Android (Kotlin, Jetpack Compose)</b> apps and a <b>Next.js</b> web platform on a NestJS, TypeScript, Prisma, PostgreSQL, Redis and Socket.IO backend, with Paddle billing, APNs and FCM push, and 25 interface languages.</li>
+      <li>Took the product from idea to public launch in July 2026. Hosted on Hetzner with Docker Compose, deployed through GitHub Actions.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><b>Developer and Automation Engineer · <em>Best Driver Kyiv</em></b><span>Aug 2025 to Present</span></div>
+    <p class="job-sub">Remote · driver certification training (Code 95, ADR, tachograph)</p>
+    <ul>
+      <li>Developed and deployed online driver examination platforms (Code 95, ADR and boat operator) on <b>React and Python</b>, live at adrtest.com.ua and katertest.com.ua.</li>
+      <li>Designed and built <b>kod-95adr.com.ua</b> on WordPress with a custom theme, migrated the company's sites between servers (cPanel/WHM), consolidated six domains with 301 redirects and retired ten old sites with 410s.</li>
+      <li>Automation: competitor price monitoring in <b>n8n</b> with web scraping and LLM parsing, <b>Telegram bots</b> for the team, and a B2B lead pipeline that pulls transport companies from public registries, filters and deduplicates them and runs email outreach.</li>
+    </ul>
+  </div>
+
+  <h2>Selected projects</h2>
+  <div class="proj"><b>DriverComply<span class="stack">Cloudflare Workers · Node</span></b><a href="https://drivercomply.com">drivercomply.com</a>
+    <p>Directory of services for truck drivers and small fleets in the US, Canada and Australia, generated from public government data (FMCSA, census.gov, BTS). About 19,500 indexable URLs from 86,000 records. Mobile Lighthouse performance 96 to 100, accessibility 100.</p></div>
+  <div class="proj"><b>AVTOKADR<span class="stack">Cloudflare Workers · KV</span></b><a href="https://avtokadr.com.ua">avtokadr.com.ua</a>
+    <p>Catalogue of 1,402 driver training and inspection centres from the official registry, in four languages, refreshed by a daily scheduled job.</p></div>
+  <div class="proj"><b>Code 95 / ADR and boat operator exams<span class="stack">React · Python</span></b><a href="https://adrtest.com.ua">adrtest.com.ua</a>
+    <p>Online certification testing with exam and practice modes, used by several training companies.</p></div>
+</main>
+</div>
+</body>
+</html>
+
