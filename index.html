@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vadym Starynets — Fullstack Developer</title>
-<meta name="description" content="Fullstack developer in Burgas, Bulgaria. Co-founder of Narval, WordPress and Elementor sites for clients in Japan, data-driven directories and business automation.">
+<meta name="description" content="Fullstack developer in Burgas, Bulgaria. Co-founder of Narval, WordPress and Elementor sites for clients in Japan, data-driven directories, business automation and open-source Windows apps.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
     color:var(--green);box-shadow:0 6px 18px rgba(53,44,28,.12)}
 
   /* ---------- section heads ---------- */
-  section{padding:26px 0 40px}
+  section{padding:26px 0 40px;scroll-margin-top:66px}
   .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:34px}
   .sec-head h2{font-size:30px;font-weight:600;letter-spacing:-.3px}
   .sec-head .rule{flex:1;height:1px;background:var(--line);transform:translateY(-6px)}
@@ -160,6 +160,7 @@
   <div class="logo">Vadym Starynets<span class="dot">.</span></div>
   <div class="links">
     <a href="#work">Work</a>
+    <a href="#open-source">Open source</a>
     <a href="#about">About</a>
     <a href="./cv.html">CV</a>
     <a class="cta" href="Vadym_Starynets_CV.pdf" download="Vadym_Starynets_CV.pdf">Download CV</a>
@@ -183,6 +184,7 @@
         <span>◍ <b>Open to remote work</b></span>
         <span>✉ <a href="mailto:work.starynets@gmail.com">work.starynets@gmail.com</a></span>
         <span><a href="https://linkedin.com/in/vadymstarynets" target="_blank">LinkedIn</a></span>
+        <span><a href="https://github.com/vadym-star" target="_blank">GitHub</a></span>
       </div>
     </div>
     <div class="portrait">
@@ -334,6 +336,49 @@
   </article>
 </div></section>
 
+<section id="open-source"><div class="wrap">
+  <div class="sec-head"><h2>Open source</h2><div class="rule"></div><span class="idx">free Windows apps</span></div>
+
+  <article class="project">
+    <div class="shot"><img src="assets/shots/cde1.jpeg" alt="CDE with several Claude Code chats and a diff" data-gallery="cde" loading="lazy"></div>
+    <div class="body">
+      <div class="kicker">Developer tool · 2026</div>
+      <h3>CDE</h3>
+      <p>A desktop workbench for Claude Code. <b>Several agent chats side by side</b>, edits shown as readable diffs,
+        permissions on each step, limits always in view, plus a file tree, Monaco editor and terminals. Unofficial,
+        no telemetry, released with an installer.</p>
+      <div class="stack"><span>TypeScript</span><span>Electron</span><span>React</span><span>Monaco</span></div>
+      <div class="plinks"><a href="https://github.com/vadym-star/CDE" target="_blank">View on GitHub →</a></div>
+    </div>
+  </article>
+
+  <article class="project rev">
+    <div class="shot"><img src="assets/shots/ryzenguard1.jpeg" alt="RyzenGuard dashboard" data-gallery="ryzenguard" loading="lazy"></div>
+    <div class="body">
+      <div class="kicker">System utility · 2026</div>
+      <h3>RyzenGuard</h3>
+      <p>Many gaming laptops quietly reset the CPU limits you set. RyzenGuard sits in the tray, reads the limits back
+        and <b>restores yours the moment the firmware changes them</b>. It adds performance modes, fan control, GPU options
+        and a battery charge limit. README in nine languages.</p>
+      <div class="stack"><span>C#</span><span>WPF</span><span>.NET</span></div>
+      <div class="plinks"><a href="https://vadym-star.github.io/RyzenGuard/" target="_blank">Project page →</a><a href="https://github.com/vadym-star/RyzenGuard" target="_blank">GitHub →</a></div>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="shot"><img src="assets/shots/nova1.jpeg" alt="Nova Voice Assistant" data-gallery="nova" loading="lazy"></div>
+    <div class="body">
+      <div class="kicker">Voice assistant · 2026</div>
+      <h3>Nova</h3>
+      <p>A voice assistant for Windows with <b>offline speech recognition</b>. Common commands run instantly on the PC,
+        you can teach it your own, and harder requests go to the AI subscription you already have. Automated tests run
+        on every change.</p>
+      <div class="stack"><span>Python</span><span>Whisper</span><span>pytest</span><span>GitHub Actions</span></div>
+      <div class="plinks"><a href="https://github.com/vadym-star/nova-voice-assistant" target="_blank">View on GitHub →</a></div>
+    </div>
+  </article>
+</div></section>
+
 <section id="about"><div class="wrap">
   <div class="sec-head"><h2>About</h2><div class="rule"></div><span class="idx">a bit about me</span></div>
   <div class="about">
@@ -366,6 +411,7 @@
   <div class="fl">
     <a href="mailto:work.starynets@gmail.com">Email</a>
     <a href="https://linkedin.com/in/vadymstarynets" target="_blank">LinkedIn</a>
+    <a href="https://github.com/vadym-star" target="_blank">GitHub</a>
     <a href="./cv.html">CV</a>
   </div>
   <div class="cr">© 2026 Vadym Starynets</div>
